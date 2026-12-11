@@ -92,7 +92,7 @@ class _SoundPickerScreenState extends State<SoundPickerScreen> {
                     alignment: AlignmentDirectional.centerStart,
                     child: GestureDetector(
                       onTap: () => Navigator.of(context).pop(sel),
-                      child: Text('‹ ${s.back}', style: TextStyle(fontSize: 17, color: p.accentText)),
+                      child: Text('‹ ${s.back}', style: TextStyle(fontSize: 17, color: p.accent)),
                     ),
                   ),
                 ),
