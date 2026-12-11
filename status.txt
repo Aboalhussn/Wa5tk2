@@ -1,0 +1,6 @@
+sha=6893a0881f7b253f78c6a36eb931498d16f1488d
+build=success
+Flutter 3.50.3 • channel stable • https://github.com/flutter/flutter.git
+Framework • revision 493b58a7f9 (23 hours ago) • 2026-12-10 11:52:49 -0800
+Engine • hash c2f14115add05f48beb96e5b5fbd13086b6e8dd7 (revision 9512202666) (47 hours ago) • 2026-12-10 00:27:21.000Z
+Tools • Dart 3.14.3 • DevTools 2.61.0
